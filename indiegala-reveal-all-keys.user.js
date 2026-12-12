@@ -7,6 +7,8 @@
 // @match        https://www.indiegala.com/library*
 // @grant        none
 // @run-at       document-idle
+// @updateURL    https://raw.githubusercontent.com/DutchProcrastinator/indiegala-reveal-all-keys/main/indiegala-reveal-all-keys.user.js
+// @downloadURL  https://raw.githubusercontent.com/DutchProcrastinator/indiegala-reveal-all-keys/main/indiegala-reveal-all-keys.user.js
 // ==/UserScript==
 
 (function () {
