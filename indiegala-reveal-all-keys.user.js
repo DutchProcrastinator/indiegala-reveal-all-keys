@@ -1,7 +1,8 @@
 // ==UserScript==
 // @name         IndieGala: Reveal all keys in a bundle
 // @namespace    local.indiegala.reveal
-// @version      1.0
+// @version      1.0.1
+// @icon         https://www.google.com/s2/favicons?sz=64&domain=indiegala.com
 // @description  Adds a "Reveal all" button to each bundle in your IndieGala library; reveals only that bundle's keys.
 // @license      GPL-3.0-or-later
 // @match        https://www.indiegala.com/library*
